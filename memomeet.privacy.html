@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - MemoMeet: AI Meeting Notes</title>
+    <style>
+        :root {
+            --primary: #10B981;
+            --accent: #0A84FF;
+            --bg-color: #0d1117;
+            --surface: #161b22;
+            --border: #30363d;
+            --text-main: #e6edf3;
+            --text-muted: #8b949e;
+            --btn-bg: #21262d;
+            --btn-hover: #30363d;
+        }
+
+        @media (prefers-color-scheme: light) {
+            :root {
+                --primary: #0F766E;
+                --accent: #0066CC;
+                --bg-color: #f6f8fa;
+                --surface: #ffffff;
+                --border: #d0d7de;
+                --text-main: #1f2328;
+                --text-muted: #656d76;
+                --btn-bg: #eaeef2;
+                --btn-hover: #d0d7de;
+            }
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.65;
+            padding: 36px 16px;
+        }
+
+        .container {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 44px;
+            position: relative;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 24px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: color-mix(in srgb, var(--primary) 16%, transparent);
+            color: var(--primary);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            flex-wrap: wrap;
+            gap: 2px;
+            background: var(--btn-bg);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 3px;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 4px 11px;
+            border-radius: 16px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lang-btn:hover { background: var(--btn-hover); color: var(--text-main); }
+        .lang-btn.active { background: var(--primary); color: #ffffff; }
+
+        .header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 20px;
+            margin-bottom: 24px;
+        }
+
+        h1 { font-size: 2rem; font-weight: 750; margin-bottom: 8px; }
+        .subtitle { color: var(--text-muted); font-size: 0.92rem; }
+        h2 { font-size: 1.25rem; margin: 28px 0 12px; color: var(--text-main); }
+        h3 { font-size: 1rem; margin-bottom: 6px; color: var(--primary); }
+        p { margin-bottom: 14px; color: var(--text-main); }
+        ul { margin: 0 0 16px 20px; }
+        li { margin-bottom: 8px; }
+        code {
+            background: var(--btn-bg);
+            padding: 2px 6px;
+            border-radius: 5px;
+            font-size: 0.88em;
+        }
+
+        .privacy-pillar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 14px;
+            margin: 20px 0 24px;
+        }
+
+        .pillar-card {
+            background: var(--btn-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px;
+        }
+
+        .pillar-card p { margin: 0; font-size: 0.9rem; color: var(--text-muted); }
+
+        a.link, footer a { color: var(--accent); text-decoration: none; }
+        a.link:hover, footer a:hover { text-decoration: underline; }
+
+        footer {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 24px 18px; }
+            h1 { font-size: 1.55rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <span id="page-badge" class="badge">Privacy First</span>
+            <div class="lang-switch" role="tablist" aria-label="Language Selector">
+                <button id="btn-en" class="lang-btn active" onclick="setLanguage('en')">EN</button>
+                <button id="btn-vi" class="lang-btn" onclick="setLanguage('vi')">VI</button>
+                <button id="btn-ja" class="lang-btn" onclick="setLanguage('ja')">日本語</button>
+                <button id="btn-de" class="lang-btn" onclick="setLanguage('de')">DE</button>
+                <button id="btn-fr" class="lang-btn" onclick="setLanguage('fr')">FR</button>
+                <button id="btn-es" class="lang-btn" onclick="setLanguage('es')">ES</button>
+            </div>
+        </div>
+
+        <!-- EN CONTENT -->
+        <div id="content-en" lang="en">
+            <header class="header">
+                <h1>Privacy Policy — MemoMeet</h1>
+                <p class="subtitle">Effective Date: December 15, 2026 &bull; Last Updated: December 15, 2026</p>
+            </header>
+            <p>At <strong>SmartGroup / CraftApp</strong> ("we", "our"), your privacy is foundational. This Privacy Policy explains how <strong>MemoMeet: AI Meeting Notes</strong> (for macOS and iOS) handles audio recordings, transcripts, live translations, meeting notes, and subscription data.</p>
+            <div class="privacy-pillar">
+                <div class="pillar-card"><h3>100% On-Device Processing</h3><p>Whisper speech-to-text, live captions, Apple Translation, and Apple Intelligence summaries run locally on your Mac &amp; iPhone.</p></div>
+                <div class="pillar-card"><h3>Zero Meeting Bots</h3><p>MemoMeet never joins your Zoom, Google Meet, or Teams calls as an external bot and never records audio to our servers.</p></div>
+                <div class="pillar-card"><h3>No Account Required</h3><p>Record, transcribe, translate, and export PDF/Markdown minutes immediately without creating an account or sharing personal identifiers.</p></div>
+            </div>
+            <h2>1. Audio &amp; Data Processed on Your Device</h2>
+            <ul>
+                <li><strong>Microphone &amp; macOS System Audio:</strong> Used solely when you explicitly start a recording to capture your voice and (on macOS) local system audio output (such as Zoom, Google Meet, Microsoft Teams, or browser calls). Raw audio files (<code>.m4a</code>) are saved strictly inside your device's private sandbox.</li>
+                <li><strong>Offline Speech Recognition (WhisperKit):</strong> Transcription and real-time captions are executed locally on Apple Silicon / Neural Engine. After downloading open-source Whisper models to your device, no internet connection is required.</li>
+                <li><strong>On-Device AI &amp; Translation:</strong> By default, meeting summaries, action items, follow-up emails, and bilingual translations use on-device <strong>Apple Intelligence</strong>, <strong>Apple Translation</strong>, or optional local <strong>Ollama</strong> on your Mac.</li>
+                <li><strong>Optional Bring-Your-Own-Key (BYOK) Cloud AI:</strong> Only if you explicitly enter your own OpenAI or Gemini API key in Settings will transcript text be sent directly from your device to your chosen provider under their privacy terms. We never proxy, intercept, or log your API key or transcripts.</li>
+                <li><strong>Optional Private iCloud Sync:</strong> If you enable iCloud Sync in Settings, your meeting metadata and transcripts sync exclusively through your private Apple CloudKit container (<code>iCloud.com.smartgroup.quietminutes</code>), which we cannot read or access.</li>
+            </ul>
+            <h2>2. In-App Purchases &amp; Subscriptions (Apple StoreKit 2)</h2>
+            <p>All Universal Purchases (Mac + iPhone), including auto-renewable subscriptions (Annual with optional 3-day free trial, Monthly) and one-time Lifetime unlocks, are processed exclusively by Apple Inc. through StoreKit 2. We never collect or store payment card numbers, billing addresses, or Apple ID credentials.</p>
+            <h2>3. Data Retention, Deletion &amp; Your Rights (GDPR / CCPA)</h2>
+            <p>Because your recordings, transcripts, and notes reside locally on your device (and optionally in your private iCloud), you have full control to delete individual meetings, audio files, or projects at any time, or uninstall the app to remove all local data. MemoMeet does not knowingly collect data from children under 13.</p>
+            <h2>4. Contact Us</h2>
+            <p><strong>SmartGroup / CraftApp Team</strong><br>Email: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Website: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 SmartGroup / CraftApp. All rights reserved. &bull; <a href="memomeet.terms.html">Terms of Service</a></p>
+            </footer>
+        </div>
+
+        <!-- VI CONTENT -->
+        <div id="content-vi" lang="vi" style="display: none;">
+            <header class="header">
+                <h1>Chính Sách Bảo Mật — MemoMeet</h1>
+                <p class="subtitle">Ngày hiệu lực: 15 tháng 12, 2026 &bull; Cập nhật lần cuối: 15 tháng 12, 2026</p>
+            </header>
+            <p>Tại <strong>SmartGroup / CraftApp</strong> ("chúng tôi"), quyền riêng tư của bạn là ưu tiên tuyệt đối. Chính sách này giải thích cách <strong>MemoMeet: Ghi Âm &amp; Tóm Tắt AI</strong> (trên macOS và iOS) xử lý bản ghi âm, lời thoại, bản dịch trực tiếp, ghi chú cuộc họp và thông tin gói đăng ký.</p>
+            <div class="privacy-pillar">
+                <div class="pillar-card"><h3>Xử Lý 100% Trên Máy</h3><p>Chuyển giọng nói Whisper, phụ đề trực tiếp, Apple Translation và tóm tắt Apple Intelligence chạy hoàn toàn cục bộ trên Mac &amp; iPhone.</p></div>
+                <div class="pillar-card"><h3>Không Thả Bot Vào Họp</h3><p>MemoMeet không bao giờ mời bot vào cuộc họp Zoom, Google Meet, Teams và không tải file ghi âm của bạn lên máy chủ của chúng tôi.</p></div>
+                <div class="pillar-card"><h3>Không Cần Tài Khoản</h3><p>Ghi âm, chép lời, dịch song ngữ và xuất biên bản PDF/Markdown ngay lập tức mà không cần đăng ký tài khoản.</p></div>
+            </div>
+            <h2>1. Dữ Liệu Âm Thanh &amp; Xử Lý Cục Bộ</h2>
+            <ul>
+                <li><strong>Micro &amp; Âm thanh hệ thống macOS:</strong> Chỉ được sử dụng khi bạn chủ động bấm ghi âm để thu giọng nói của bạn và (trên macOS) âm thanh phát ra từ hệ thống (Zoom, Google Meet, Microsoft Teams, trình duyệt). File ghi âm (<code>.m4a</code>) chỉ lưu trong vùng nhớ Sandbox riêng tư trên thiết bị của bạn.</li>
+                <li><strong>Chuyển giọng nói Offline (WhisperKit):</strong> Chép lời và phụ đề thời gian thực chạy trực tiếp trên chip Apple Silicon / Neural Engine. Sau khi tải mô hình Whisper về máy, ứng dụng hoạt động không cần kết nối Internet.</li>
+                <li><strong>AI Tóm Tắt &amp; Dịch Thuật Trên Máy:</strong> Mặc định, việc tóm tắt biên bản, trích xuất đầu việc, soạn email và dịch song ngữ sử dụng <strong>Apple Intelligence</strong>, <strong>Apple Translation</strong> trên thiết bị hoặc <strong>Ollama</strong> cục bộ trên máy Mac.</li>
+                <li><strong>Tùy chọn tự nhập API Key (BYOK):</strong> Chỉ khi bạn chủ động nhập khóa API OpenAI hoặc Gemini trong Cài đặt, nội dung văn bản mới được gửi trực tiếp từ máy bạn đến nhà cung cấp bạn chọn theo chính sách của họ. Chúng tôi không đi qua máy chủ trung gian, không lưu khóa API hay lời thoại của bạn.</li>
+                <li><strong>Đồng bộ iCloud Riêng Tư (Tùy chọn):</strong> Khi bạn bật iCloud Sync trong Cài đặt, ghi chú và lời thoại được đồng bộ qua kho Apple CloudKit riêng của bạn (<code>iCloud.com.smartgroup.quietminutes</code>); chúng tôi không có quyền đọc hay truy cập.</li>
+            </ul>
+            <h2>2. Thanh Toán In-App Purchase (Apple StoreKit 2)</h2>
+            <p>Mọi giao dịch Universal Purchase (dùng chung Mac + iPhone), gồm gói tự động gia hạn (Gói Năm có dùng thử 3 ngày miễn phí nếu đủ điều kiện, Gói Tháng) và Gói Trọn Đời mua 1 lần, đều do Apple Inc. xử lý trực tiếp qua StoreKit 2. Chúng tôi không thu thập số thẻ thanh toán hay thông tin Apple ID.</p>
+            <h2>3. Lưu Trữ, Xóa Dữ Liệu &amp; Quyền Của Bạn (GDPR / CCPA)</h2>
+            <p>Vì toàn bộ bản ghi âm, lời thoại và biên bản nằm cục bộ trên thiết bị của bạn (và iCloud cá nhân nếu bật), bạn toàn quyền xóa từng cuộc họp, thư mục hoặc gỡ ứng dụng để xóa sạch dữ liệu bất cứ lúc nào. MemoMeet không chủ định thu thập dữ liệu của trẻ em dưới 13 tuổi.</p>
+            <h2>4. Thông Tin Liên Hệ</h2>
+            <p><strong>Đội ngũ SmartGroup / CraftApp</strong><br>Email: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Website: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 SmartGroup / CraftApp. Đã đăng ký bản quyền. &bull; <a href="memomeet.terms.html">Điều Khoản Dịch Vụ</a></p>
+            </footer>
+        </div>
+
+        <!-- JA CONTENT -->
+        <div id="content-ja" lang="ja" style="display: none;">
+            <header class="header">
+                <h1>プライバシーポリシー — MemoMeet</h1>
+                <p class="subtitle">発効日: 2026年12月15日 &bull; 最終更新日: 2026年12月15日</p>
+            </header>
+            <p><strong>SmartGroup / CraftApp</strong>（以下「当社」）は、お客様のプライバシーを最優先に考えています。本ポリシーは、macOSおよびiOS向けアプリ <strong>MemoMeet: AI議事録・文字起こし</strong> における音声データ、文字起こし、翻訳、およびサブスクリプション情報の取り扱いについて説明します。</p>
+            <div class="privacy-pillar">
+                <div class="pillar-card"><h3>100%オンデバイス処理</h3><p>Whisper文字起こし、リアルタイム字幕、Apple翻訳、Apple Intelligenceによる要約はすべてMac・iPhone内で完結します。</p></div>
+                <div class="pillar-card"><h3>会議ボット不要</h3><p>Zoom・Google Meet・Teamsにボットを参加させることはなく、音声を当社サーバーへアップロードすることも一切ありません。</p></div>
+                <div class="pillar-card"><h3>アカウント登録不要</h3><p>ログインや個人情報の登録なしに、録音・文字起こし・PDF/Markdown書き出しをすぐにご利用いただけます。</p></div>
+            </div>
+            <h2>1. デバイス上で処理されるデータ</h2>
+            <ul>
+                <li><strong>マイクおよびmacOSシステム音声：</strong> お客様が録音を開始した際にのみ使用され、音声ファイル（<code>.m4a</code>）は端末内の安全なサンドボックス領域にのみ保存されます。</li>
+                <li><strong>オフライン音声認識（WhisperKit）：</strong> モデルダウンロード後はインターネット接続なしでApple Silicon / Neural Engine上でローカル処理されます。</li>
+                <li><strong>任意設定の外部API（BYOK）およびiCloud同期：</strong> 設定で独自のOpenAI/Gemini APIキーを入力した場合のみ、テキストが端末から各プロバイダーへ直接送信されます。iCloud同期はお客様個人のプライベートCloudKit領域のみを使用します。</li>
+            </ul>
+            <h2>2. アプリ内課金（Apple StoreKit 2）</h2>
+            <p>Mac・iPhone共通のユニバーサル購入（年額プラン・月額プラン・買い切りプラン）はすべてApple Inc.により処理されます。当社はクレジットカード情報やApple IDを取得・保持しません。</p>
+            <h2>3. データの削除およびお問い合わせ</h2>
+            <p>録音データや議事録はいつでもアプリ内から削除できます。ご不明な点は下記までご連絡ください。</p>
+            <p><strong>SmartGroup / CraftApp チーム</strong><br>メール: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>ウェブサイト: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 SmartGroup / CraftApp. All rights reserved. &bull; <a href="memomeet.terms.html">利用規約</a></p>
+            </footer>
+        </div>
+
+        <!-- DE CONTENT -->
+        <div id="content-de" lang="de" style="display: none;">
+            <header class="header">
+                <h1>Datenschutzrichtlinie — MemoMeet</h1>
+                <p class="subtitle">Gültig ab: 15. Dezember 2026 &bull; Zuletzt aktualisiert: 15. Dezember 2026</p>
+            </header>
+            <p>Bei <strong>SmartGroup / CraftApp</strong> steht Ihre Privatsphäre an erster Stelle. Diese Richtlinie erläutert, wie <strong>MemoMeet: KI Meeting Notizen</strong> (macOS &amp; iOS) Audioaufnahmen, Transkripte, Live-Übersetzungen und Abonnementdaten verarbeitet.</p>
+            <div class="privacy-pillar">
+                <div class="pillar-card"><h3>100 % Lokal auf dem Gerät</h3><p>Whisper-Transkription, Live-Untertitel, Apple Translation und Apple Intelligence laufen direkt auf Ihrem Mac &amp; iPhone.</p></div>
+                <div class="pillar-card"><h3>Keine Meeting-Bots</h3><p>MemoMeet tritt Ihren Zoom-, Meet- oder Teams-Calls nicht als Bot bei und lädt keine Audiodateien auf unsere Server hoch.</p></div>
+                <div class="pillar-card"><h3>Kein Konto erforderlich</h3><p>Nutzen Sie Aufnahme, Transkription und PDF-Export sofort ohne Registrierung oder Tracking.</p></div>
+            </div>
+            <h2>1. Lokal verarbeitete Daten</h2>
+            <ul>
+                <li><strong>Mikrofon &amp; macOS-Systemaudio:</strong> Werden ausschließlich bei aktiv gestarteter Aufnahme genutzt. Audiodateien (<code>.m4a</code>) verbleiben in der privaten App-Sandbox Ihres Geräts.</li>
+                <li><strong>Offline-KI &amp; optionale Dienste:</strong> Standardmäßig erfolgen Transkription und Zusammenfassung offline. Nur wenn Sie in den Einstellungen einen eigenen API-Schlüssel (BYOK) hinterlegen, wird Text direkt an Ihren gewählten Anbieter übermittelt. Optionale iCloud-Synchronisation nutzt ausschließlich Ihren privaten Apple CloudKit-Speicher.</li>
+            </ul>
+            <h2>2. Käufe &amp; Abonnements (Apple StoreKit 2)</h2>
+            <p>Alle Käufe (Universal Purchase für Mac + iPhone) werden direkt von Apple Inc. abgewickelt. Wir erhalten keinen Zugriff auf Zahlungs- oder Apple-ID-Daten.</p>
+            <h2>3. DSGVO-Rechte &amp; Kontakt</h2>
+            <p>Sie können Aufnahmen und Projekte jederzeit lokal löschen. Kontakt bei Fragen zum Datenschutz:</p>
+            <p><strong>SmartGroup / CraftApp Team</strong><br>E-Mail: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Website: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 SmartGroup / CraftApp. Alle Rechte vorbehalten. &bull; <a href="memomeet.terms.html">Nutzungsbedingungen</a></p>
+            </footer>
+        </div>
+
+        <!-- FR CONTENT -->
+        <div id="content-fr" lang="fr" style="display: none;">
+            <header class="header">
+                <h1>Politique de Confidentialité — MemoMeet</h1>
+                <p class="subtitle">Date d'effet : 15 décembre 2026 &bull; Dernière mise à jour : 15 décembre 2026</p>
+            </header>
+            <p>Chez <strong>SmartGroup / CraftApp</strong>, votre confidentialité est essentielle. Cette politique explique comment <strong>MemoMeet : Notes de Réunion IA</strong> (macOS &amp; iOS) traite vos enregistrements audio, transcriptions et résumés.</p>
+            <div class="privacy-pillar">
+                <div class="pillar-card"><h3>100 % Local sur l'Appareil</h3><p>La transcription Whisper, les sous-titres en direct, Apple Translation et Apple Intelligence fonctionnent localement.</p></div>
+                <div class="pillar-card"><h3>Zéro Bot de Réunion</h3><p>Aucun bot n'est invité dans vos appels Zoom, Meet ou Teams et aucun fichier audio n'est envoyé sur nos serveurs.</p></div>
+                <div class="pillar-card"><h3>Sans Compte</h3><p>Enregistrez, transcrivez et exportez vos comptes-rendus PDF/Markdown immédiatement sans créer de compte.</p></div>
+            </div>
+            <h2>1. Données Traitées Localement</h2>
+            <ul>
+                <li><strong>Microphone et Audio Système macOS :</strong> Utilisés uniquement lorsque vous démarrez un enregistrement. Les fichiers (<code>.m4a</code>) restent dans le conteneur Sandbox sécurisé de votre appareil.</li>
+                <li><strong>Clé API Optionnelle (BYOK) &amp; iCloud :</strong> Aucune donnée ne quitte votre appareil sauf si vous configurez volontairement votre propre clé API (OpenAI/Gemini) ou activez la synchronisation iCloud privée Apple CloudKit.</li>
+            </ul>
+            <h2>2. Achats Intégrés (Apple StoreKit 2)</h2>
+            <p>Les abonnements et l'achat unique À vie (Achat Universel Mac + iPhone) sont gérés exclusivement par Apple Inc. Nous ne collectons aucune donnée bancaire.</p>
+            <h2>3. Vos Droits (RGPD) &amp; Contact</h2>
+            <p>Vous pouvez supprimer vos réunions à tout moment depuis l'application. Contact :</p>
+            <p><strong>Équipe SmartGroup / CraftApp</strong><br>E-mail : <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Site web : <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 SmartGroup / CraftApp. Tous droits réservés. &bull; <a href="memomeet.terms.html">Conditions d'Utilisation</a></p>
+            </footer>
+        </div>
+
+        <!-- ES CONTENT -->
+        <div id="content-es" lang="es" style="display: none;">
+            <header class="header">
+                <h1>Política de Privacidad — MemoMeet</h1>
+                <p class="subtitle">Fecha de vigencia: 15 de diciembre de 2026 &bull; Última actualización: 15 de diciembre de 2026</p>
+            </header>
+            <p>En <strong>SmartGroup / CraftApp</strong> su privacidad es lo primero. Esta política explica cómo <strong>MemoMeet: Notas de Reunión IA</strong> (macOS e iOS) procesa grabaciones de audio, transcripciones, traducciones y suscripciones.</p>
+            <div class="privacy-pillar">
+                <div class="pillar-card"><h3>100 % en el Dispositivo</h3><p>Whisper, subtítulos en vivo, Apple Translation y resúmenes con Apple Intelligence se ejecutan localmente en su Mac y iPhone.</p></div>
+                <div class="pillar-card"><h3>Sin Bots en Reuniones</h3><p>MemoMeet nunca añade bots a sus llamadas de Zoom, Meet o Teams ni sube sus audios a nuestros servidores.</p></div>
+                <div class="pillar-card"><h3>Sin Registro</h3><p>Grabe, transcriba y exporte actas en PDF o Markdown al instante sin crear cuentas ni perfiles.</p></div>
+            </div>
+            <h2>1. Datos Procesados Localmente</h2>
+            <ul>
+                <li><strong>Micrófono y Audio del Sistema macOS:</strong> Solo se activan cuando inicia una grabación. Los archivos (<code>.m4a</code>) permanecen dentro del entorno seguro (Sandbox) de su dispositivo.</li>
+                <li><strong>API Propia Opcional (BYOK) y iCloud:</strong> Ningún texto sale de su dispositivo salvo que configure su propia clave de API (OpenAI/Gemini) o active la sincronización privada con su cuenta personal de Apple iCloud.</li>
+            </ul>
+            <h2>2. Compras y Suscripciones (Apple StoreKit 2)</h2>
+            <p>Las suscripciones y el pago único de por vida (Compra Universal Mac + iPhone) son gestionados directamente por Apple Inc. Nunca accedemos a sus datos de pago.</p>
+            <h2>3. Derechos (RGPD / CCPA) y Contacto</h2>
+            <p>Puede eliminar cualquier grabación o proyecto en cualquier momento. Contacto:</p>
+            <p><strong>Equipo SmartGroup / CraftApp</strong><br>Correo electrónico: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Sitio web: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 SmartGroup / CraftApp. Todos los derechos reservados. &bull; <a href="memomeet.terms.html">Términos de Servicio</a></p>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        const SUPPORTED = ['en', 'vi', 'ja', 'de', 'fr', 'es'];
+        const TITLES = {
+            en: 'Privacy Policy - MemoMeet',
+            vi: 'Chính Sách Bảo Mật - MemoMeet',
+            ja: 'プライバシーポリシー - MemoMeet',
+            de: 'Datenschutzrichtlinie - MemoMeet',
+            fr: 'Politique de Confidentialité - MemoMeet',
+            es: 'Política de Privacidad - MemoMeet'
+        };
+        const BADGES = {
+            en: 'Privacy First',
+            vi: 'Ưu Tiên Bảo Mật',
+            ja: 'プライバシー優先',
+            de: 'Datenschutz Zuerst',
+            fr: 'Confidentialité',
+            es: 'Privacidad Primero'
+        };
+
+        function setLanguage(lang) {
+            const code = SUPPORTED.includes(lang) ? lang : 'en';
+            SUPPORTED.forEach(c => {
+                const el = document.getElementById('content-' + c);
+                const btn = document.getElementById('btn-' + c);
+                if (el) el.style.display = (c === code) ? 'block' : 'none';
+                if (btn) btn.classList.toggle('active', c === code);
+            });
+            document.getElementById('page-badge').innerText = BADGES[code] || BADGES.en;
+            document.title = TITLES[code] || TITLES.en;
+            document.documentElement.lang = code;
+            try { localStorage.setItem('memomeet_lang', code); } catch (e) {}
+        }
+
+        (function() {
+            const params = new URLSearchParams(window.location.search);
+            const q = (params.get('lang') || '').toLowerCase().slice(0, 2);
+            if (SUPPORTED.includes(q)) { setLanguage(q); return; }
+            try {
+                const saved = localStorage.getItem('memomeet_lang');
+                if (saved && SUPPORTED.includes(saved)) { setLanguage(saved); return; }
+            } catch (e) {}
+            const nav = (navigator.language || navigator.userLanguage || 'en').toLowerCase().slice(0, 2);
+            setLanguage(SUPPORTED.includes(nav) ? nav : 'en');
+        })();
+    </script>
+</body>
+</html>

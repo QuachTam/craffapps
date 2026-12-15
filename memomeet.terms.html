@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - MemoMeet: AI Meeting Notes</title>
+    <style>
+        :root {
+            --primary: #0A84FF;
+            --accent: #0A84FF;
+            --bg-color: #0d1117;
+            --surface: #161b22;
+            --border: #30363d;
+            --text-main: #e6edf3;
+            --text-muted: #8b949e;
+            --btn-bg: #21262d;
+            --btn-hover: #30363d;
+        }
+
+        @media (prefers-color-scheme: light) {
+            :root {
+                --primary: #0F766E;
+                --accent: #0066CC;
+                --bg-color: #f6f8fa;
+                --surface: #ffffff;
+                --border: #d0d7de;
+                --text-main: #1f2328;
+                --text-muted: #656d76;
+                --btn-bg: #eaeef2;
+                --btn-hover: #d0d7de;
+            }
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.65;
+            padding: 36px 16px;
+        }
+
+        .container {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 44px;
+            position: relative;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 24px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: color-mix(in srgb, var(--primary) 16%, transparent);
+            color: var(--primary);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            flex-wrap: wrap;
+            gap: 2px;
+            background: var(--btn-bg);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 3px;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 4px 11px;
+            border-radius: 16px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lang-btn:hover { background: var(--btn-hover); color: var(--text-main); }
+        .lang-btn.active { background: var(--primary); color: #ffffff; }
+
+        .header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 20px;
+            margin-bottom: 24px;
+        }
+
+        h1 { font-size: 2rem; font-weight: 750; margin-bottom: 8px; }
+        .subtitle { color: var(--text-muted); font-size: 0.92rem; }
+        h2 { font-size: 1.25rem; margin: 28px 0 12px; color: var(--text-main); }
+        p { margin-bottom: 14px; color: var(--text-main); }
+        ul { margin: 0 0 16px 20px; }
+        li { margin-bottom: 8px; }
+
+        .notice-box {
+            background: var(--btn-bg);
+            border-left: 4px solid var(--primary);
+            border-radius: 8px;
+            padding: 14px 16px;
+            margin: 18px 0;
+            font-size: 0.93rem;
+        }
+
+        a.link, footer a { color: var(--accent); text-decoration: none; }
+        a.link:hover, footer a:hover { text-decoration: underline; }
+
+        footer {
+            margin-top: 32px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.88rem;
+        }
+
+        @media (max-width: 600px) {
+            .container { padding: 24px 18px; }
+            h1 { font-size: 1.55rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <span id="page-badge" class="badge">Terms of Service</span>
+            <div class="lang-switch" role="tablist" aria-label="Language Selector">
+                <button id="btn-en" class="lang-btn active" onclick="setLanguage('en')">EN</button>
+                <button id="btn-vi" class="lang-btn" onclick="setLanguage('vi')">VI</button>
+                <button id="btn-ja" class="lang-btn" onclick="setLanguage('ja')">日本語</button>
+                <button id="btn-de" class="lang-btn" onclick="setLanguage('de')">DE</button>
+                <button id="btn-fr" class="lang-btn" onclick="setLanguage('fr')">FR</button>
+                <button id="btn-es" class="lang-btn" onclick="setLanguage('es')">ES</button>
+            </div>
+        </div>
+
+        <!-- EN CONTENT -->
+        <div id="content-en" lang="en">
+            <header class="header">
+                <h1>Terms of Service — MemoMeet</h1>
+                <p class="subtitle">Effective Date: December 15, 2026 &bull; Last Updated: December 15, 2026</p>
+            </header>
+            <p>By downloading or using <strong>MemoMeet: AI Meeting Notes</strong> ("the App") on macOS or iOS, you agree to these Terms of Service and Apple's Standard End User License Agreement (<a class="link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple EULA</a>).</p>
+
+            <h2>1. Recording Consent &amp; Lawful Use</h2>
+            <div class="notice-box">
+                <strong>Important:</strong> You are solely responsible for complying with all applicable local, state, federal, and international call-recording and privacy laws (including two-party / all-party consent laws) before recording any meeting, call, or conversation. Always inform participants and obtain required consent.
+            </div>
+
+            <h2>2. Subscriptions, Free Trial &amp; Lifetime Unlock</h2>
+            <ul>
+                <li><strong>Universal Purchase (Mac + iPhone):</strong> Unlocking MemoMeet Pro via your Apple ID grants Pro access across supported macOS and iOS devices signed into the same Apple ID.</li>
+                <li><strong>Auto-Renewable Subscriptions:</strong> Pro Annual (with optional 3-day free trial for eligible new subscribers) and Pro Monthly automatically renew unless canceled at least 24 hours before the end of the current period. Payment is charged to your Apple ID account at confirmation or at the end of the trial.</li>
+                <li><strong>Managing &amp; Canceling:</strong> You can manage or cancel subscriptions anytime in your Apple Account Settings. Unused portions of a free trial are forfeited upon purchasing a subscription.</li>
+                <li><strong>Lifetime Unlock:</strong> Pro Lifetime is a one-time non-consumable purchase providing permanent access to MemoMeet Pro features for the supported lifecycle of the app.</li>
+                <li><strong>Refunds:</strong> All billing and refund requests are handled exclusively by Apple Inc. via <a class="link" href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+            </ul>
+
+            <h2>3. AI Transcription, Translation &amp; Summary Accuracy</h2>
+            <p>On-device speech recognition (WhisperKit), live translations, and AI-generated summaries, action items, or follow-up emails are provided for productivity assistance only. AI outputs may occasionally contain inaccuracies or omissions. Always review critical meeting minutes, legal, financial, or medical notes before sharing or relying on them.</p>
+
+            <h2>4. Optional Third-Party AI Providers (BYOK)</h2>
+            <p>If you choose to configure your own OpenAI or Gemini API key, your usage of those services is governed by their respective terms and billing policies. SmartGroup / CraftApp is not responsible for third-party service availability or API charges.</p>
+
+            <h2>5. Intellectual Property &amp; Disclaimer</h2>
+            <p>You retain 100% ownership of your recordings, notes, transcripts, and exported PDF/Markdown documents. The App is provided "AS IS" without warranties of any kind to the maximum extent permitted by law.</p>
+
+            <h2>6. Contact</h2>
+            <p><strong>SmartGroup / CraftApp Team</strong><br>Email: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Website: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 SmartGroup / CraftApp. All rights reserved. &bull; <a href="memomeet.privacy.html">Privacy Policy</a></p>
+            </footer>
+        </div>
+
+        <!-- VI CONTENT -->
+        <div id="content-vi" lang="vi" style="display: none;">
+            <header class="header">
+                <h1>Điều Khoản Dịch Vụ — MemoMeet</h1>
+                <p class="subtitle">Ngày hiệu lực: 15 tháng 12, 2026 &bull; Cập nhật lần cuối: 15 tháng 12, 2026</p>
+            </header>
+            <p>Khi tải xuống hoặc sử dụng <strong>MemoMeet: Ghi Âm &amp; Tóm Tắt AI</strong> ("Ứng dụng") trên macOS hoặc iOS, bạn đồng ý với Điều khoản này cùng Thỏa thuận Cấp phép Người dùng Cuối tiêu chuẩn của Apple (<a class="link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple EULA</a>).</p>
+
+            <h2>1. Quyền Ghi Âm &amp; Tuân Thủ Pháp Luật</h2>
+            <div class="notice-box">
+                <strong>Lưu ý quan trọng:</strong> Bạn hoàn toàn chịu trách nhiệm tuân thủ quy định pháp luật tại địa phương về quyền ghi âm cuộc gọi/cuộc họp và quyền riêng tư trước khi ghi âm bất kỳ cuộc trò chuyện nào. Hãy thông báo và xin phép những người tham gia khi pháp luật yêu cầu.
+            </div>
+
+            <h2>2. Gói Đăng Ký, Dùng Thử Miễn Phí &amp; Gói Trọn Đời</h2>
+            <ul>
+                <li><strong>Dùng chung Mac + iPhone (Universal Purchase):</strong> Mở khóa MemoMeet Pro bằng Apple ID sẽ tự động áp dụng trên cả máy Mac và iPhone đăng nhập cùng Apple ID.</li>
+                <li><strong>Gói tự động gia hạn:</strong> Gói Năm (kèm dùng thử 3 ngày miễn phí nếu đủ điều kiện) và Gói Tháng tự động gia hạn trừ khi bạn hủy ít nhất 24 giờ trước khi kết thúc chu kỳ hiện tại.</li>
+                <li><strong>Quản lý &amp; Hủy gói:</strong> Bạn có thể quản lý hoặc hủy bất cứ lúc nào trong phần Cài đặt Apple ID.</li>
+                <li><strong>Gói Trọn Đời (Lifetime):</strong> Thanh toán 1 lần duy nhất (Non-Consumable) để sử dụng vĩnh viễn các tính năng MemoMeet Pro trong vòng đời hỗ trợ của ứng dụng.</li>
+                <li><strong>Hoàn tiền:</strong> Mọi yêu cầu thanh toán và hoàn tiền do Apple Inc. xử lý trực tiếp tại <a class="link" href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+            </ul>
+
+            <h2>3. Độ Chính Xác Của Chép Lời, Dịch &amp; Tóm Tắt AI</h2>
+            <p>Tính năng chuyển giọng nói (WhisperKit), dịch trực tiếp và tóm tắt biên bản AI được cung cấp nhằm hỗ trợ năng suất. Nội dung do AI tạo ra đôi khi có thể sai sót; vui lòng kiểm tra lại các biên bản quan trọng (pháp lý, tài chính, y tế) trước khi gửi đi hoặc ra quyết định.</p>
+
+            <h2>4. Nhà Cung Cấp AI Bên Thứ Ba (BYOK)</h2>
+            <p>Nếu bạn tự nhập API key của OpenAI hoặc Gemini trong Cài đặt, việc sử dụng và chi phí API tuân theo điều khoản riêng của nhà cung cấp đó.</p>
+
+            <h2>5. Quyền Sở Hữu Dữ Liệu &amp; Liên Hệ</h2>
+            <p>Bạn giữ 100% quyền sở hữu đối với mọi file ghi âm, lời thoại và biên bản PDF/Markdown của mình.</p>
+            <p><strong>Đội ngũ SmartGroup / CraftApp</strong><br>Email: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Website: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 SmartGroup / CraftApp. Đã đăng ký bản quyền. &bull; <a href="memomeet.privacy.html">Chính Sách Bảo Mật</a></p>
+            </footer>
+        </div>
+
+        <!-- JA CONTENT -->
+        <div id="content-ja" lang="ja" style="display: none;">
+            <header class="header">
+                <h1>利用規約 — MemoMeet</h1>
+                <p class="subtitle">発効日: 2026年12月15日 &bull; 最終更新日: 2026年12月15日</p>
+            </header>
+            <p><strong>MemoMeet</strong>（macOS / iOS）をダウンロードまたは利用することにより、本利用規約およびAppleの標準エンドユーザー使用許諾契約（<a class="link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple EULA</a>）に同意したものとみなされます。</p>
+            <h2>1. 録音の同意と法令遵守</h2>
+            <div class="notice-box">会議や通話の録音にあたっては、適用されるすべての法令および参加者の同意要件を遵守する責任がお客様にあります。</div>
+            <h2>2. サブスクリプションと買い切りプラン</h2>
+            <ul>
+                <li><strong>ユニバーサル購入：</strong> 同一のApple IDでMacおよびiPhoneの両方でPro機能をご利用いただけます。</li>
+                <li><strong>自動更新：</strong> 年額・月額プランは期間終了の24時間前までにApple ID設定から解約しない限り自動更新されます。買い切りプランは1回限りの支払いです。</li>
+                <li><strong>返金：</strong> 請求・返金手続きはすべてApple Inc.が行います。</li>
+            </ul>
+            <h2>3. AI出力に関する免責事項</h2>
+            <p>文字起こし・翻訳・AI要約は業務補助を目的としており、完全な正確性を保証するものではありません。重要な議事録は共有前に必ずご確認ください。</p>
+            <h2>4. お問い合わせ</h2>
+            <p><strong>SmartGroup / CraftApp チーム</strong><br>メール: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a></p>
+            <footer>
+                <p>&copy; 2026 SmartGroup / CraftApp. All rights reserved. &bull; <a href="memomeet.privacy.html">プライバシーポリシー</a></p>
+            </footer>
+        </div>
+
+        <!-- DE CONTENT -->
+        <div id="content-de" lang="de" style="display: none;">
+            <header class="header">
+                <h1>Nutzungsbedingungen — MemoMeet</h1>
+                <p class="subtitle">Gültig ab: 15. Dezember 2026 &bull; Zuletzt aktualisiert: 15. Dezember 2026</p>
+            </header>
+            <p>Durch die Nutzung von <strong>MemoMeet</strong> (macOS &amp; iOS) stimmen Sie diesen Bedingungen sowie der <a class="link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard-EULA</a> zu.</p>
+            <h2>1. Einwilligung zur Aufnahme</h2>
+            <div class="notice-box">Sie sind allein dafür verantwortlich, vor jeder Gesprächs- oder Meeting-Aufnahme alle geltenden Datenschutz- und Einwilligungsgesetze einzuhalten und alle Teilnehmenden zu informieren.</div>
+            <h2>2. Abonnements &amp; Lifetime-Kauf</h2>
+            <ul>
+                <li><strong>Universal Purchase:</strong> Ein Kauf schaltet MemoMeet Pro für Mac und iPhone unter derselben Apple-ID frei.</li>
+                <li><strong>Automatische Verlängerung:</strong> Abonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ablauf in den Apple-ID-Einstellungen gekündigt werden.</li>
+                <li><strong>Erstattungen:</strong> Abrechnung und Erstattungen erfolgen direkt über Apple Inc.</li>
+            </ul>
+            <h2>3. Haftungsausschluss für KI-Inhalte</h2>
+            <p>Transkripte, Übersetzungen und KI-Zusammenfassungen dienen der Produktivitätsunterstützung und können Fehler enthalten. Bitte prüfen Sie wichtige Protokolle vor der Weitergabe.</p>
+            <h2>4. Kontakt</h2>
+            <p><strong>SmartGroup / CraftApp Team</strong><br>E-Mail: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a></p>
+            <footer>
+                <p>&copy; 2026 SmartGroup / CraftApp. Alle Rechte vorbehalten. &bull; <a href="memomeet.privacy.html">Datenschutzrichtlinie</a></p>
+            </footer>
+        </div>
+
+        <!-- FR CONTENT -->
+        <div id="content-fr" lang="fr" style="display: none;">
+            <header class="header">
+                <h1>Conditions d'Utilisation — MemoMeet</h1>
+                <p class="subtitle">Date d'effet : 15 décembre 2026 &bull; Dernière mise à jour : 15 décembre 2026</p>
+            </header>
+            <p>En utilisant <strong>MemoMeet</strong> (macOS &amp; iOS), vous acceptez les présentes conditions ainsi que le <a class="link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">CLUF standard d'Apple</a>.</p>
+            <h2>1. Consentement à l'Enregistrement</h2>
+            <div class="notice-box">Il vous appartient de respecter toutes les lois locales concernant l'enregistrement des appels et réunions et d'obtenir le consentement requis des participants.</div>
+            <h2>2. Abonnements et Accès À Vie</h2>
+            <ul>
+                <li><strong>Achat Universel :</strong> Un seul achat débloque MemoMeet Pro sur Mac et iPhone avec le même identifiant Apple.</li>
+                <li><strong>Renouvellement automatique :</strong> Les abonnements se renouvellent automatiquement sauf annulation au moins 24 heures avant la fin de la période en cours dans les réglages Apple ID.</li>
+            </ul>
+            <h2>3. Exactitude de l'IA</h2>
+            <p>Les transcriptions, traductions et résumés générés par IA peuvent comporter des erreurs ; veuillez toujours relire vos comptes-rendus importants.</p>
+            <h2>4. Contact</h2>
+            <p><strong>Équipe SmartGroup / CraftApp</strong><br>E-mail : <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a></p>
+            <footer>
+                <p>&copy; 2026 SmartGroup / CraftApp. Tous droits réservés. &bull; <a href="memomeet.privacy.html">Politique de Confidentialité</a></p>
+            </footer>
+        </div>
+
+        <!-- ES CONTENT -->
+        <div id="content-es" lang="es" style="display: none;">
+            <header class="header">
+                <h1>Términos de Servicio — MemoMeet</h1>
+                <p class="subtitle">Fecha de vigencia: 15 de diciembre de 2026 &bull; Última actualización: 15 de diciembre de 2026</p>
+            </header>
+            <p>Al utilizar <strong>MemoMeet</strong> (macOS e iOS), acepta estos Términos de Servicio y el <a class="link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">CLUF estándar de Apple</a>.</p>
+            <h2>1. Consentimiento de Grabación</h2>
+            <div class="notice-box">Usted es el único responsable de cumplir con todas las leyes locales sobre grabación de llamadas y reuniones y de obtener el consentimiento necesario de los participantes.</div>
+            <h2>2. Suscripciones y Compra Única</h2>
+            <ul>
+                <li><strong>Compra Universal:</strong> Desbloquea MemoMeet Pro en Mac y iPhone con el mismo Apple ID.</li>
+                <li><strong>Renovación automática:</strong> Las suscripciones se renuevan automáticamente salvo cancelación al menos 24 horas antes del final del periodo actual en los ajustes de su Apple ID.</li>
+            </ul>
+            <h2>3. Precisión de la IA</h2>
+            <p>Las transcripciones, traducciones y resúmenes generados por IA pueden contener errores. Revise siempre las actas importantes antes de compartirlas.</p>
+            <h2>4. Contacto</h2>
+            <p><strong>Equipo SmartGroup / CraftApp</strong><br>Correo electrónico: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a></p>
+            <footer>
+                <p>&copy; 2026 SmartGroup / CraftApp. Todos los derechos reservados. &bull; <a href="memomeet.privacy.html">Política de Privacidad</a></p>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        const SUPPORTED = ['en', 'vi', 'ja', 'de', 'fr', 'es'];
+        const TITLES = {
+            en: 'Terms of Service - MemoMeet',
+            vi: 'Điều Khoản Dịch Vụ - MemoMeet',
+            ja: '利用規約 - MemoMeet',
+            de: 'Nutzungsbedingungen - MemoMeet',
+            fr: "Conditions d'Utilisation - MemoMeet",
+            es: 'Términos de Servicio - MemoMeet'
+        };
+        const BADGES = {
+            en: 'Terms of Service',
+            vi: 'Điều Khoản Dịch Vụ',
+            ja: '利用規約',
+            de: 'Nutzungsbedingungen',
+            fr: "Conditions d'Utilisation",
+            es: 'Términos de Servicio'
+        };
+
+        function setLanguage(lang) {
+            const code = SUPPORTED.includes(lang) ? lang : 'en';
+            SUPPORTED.forEach(c => {
+                const el = document.getElementById('content-' + c);
+                const btn = document.getElementById('btn-' + c);
+                if (el) el.style.display = (c === code) ? 'block' : 'none';
+                if (btn) btn.classList.toggle('active', c === code);
+            });
+            document.getElementById('page-badge').innerText = BADGES[code] || BADGES.en;
+            document.title = TITLES[code] || TITLES.en;
+            document.documentElement.lang = code;
+            try { localStorage.setItem('memomeet_lang', code); } catch (e) {}
+        }
+
+        (function() {
+            const params = new URLSearchParams(window.location.search);
+            const q = (params.get('lang') || '').toLowerCase().slice(0, 2);
+            if (SUPPORTED.includes(q)) { setLanguage(q); return; }
+            try {
+                const saved = localStorage.getItem('memomeet_lang');
+                if (saved && SUPPORTED.includes(saved)) { setLanguage(saved); return; }
+            } catch (e) {}
+            const nav = (navigator.language || navigator.userLanguage || 'en').toLowerCase().slice(0, 2);
+            setLanguage(SUPPORTED.includes(nav) ? nav : 'en');
+        })();
+    </script>
+</body>
+</html>
